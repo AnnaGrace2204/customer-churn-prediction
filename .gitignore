@@ -15,3 +15,13 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Data (contents ignored; folders kept via .gitkeep)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Packaging and app secrets
+*.egg-info/
+.streamlit/secrets.toml
