@@ -25,3 +25,6 @@ data/processed/*
 # Packaging and app secrets
 *.egg-info/
 .streamlit/secrets.toml
+
+# Editor settings
+.vscode/
